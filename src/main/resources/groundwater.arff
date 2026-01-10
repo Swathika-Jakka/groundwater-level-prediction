@@ -1,0 +1,19 @@
+@relation groundwater1
+
+@attribute Rainfall numeric
+@attribute Temperature numeric
+@attribute Evaporation numeric
+@attribute PreviousWaterLevel numeric
+@attribute GroundWaterLevel numeric
+
+@data
+120,32,5.2,15.1,15.8
+90,30,4.8,15.8,16.2
+60,34,6.0,16.2,15.9
+30,36,6.5,15.9,15.3
+150,29,4.2,15.3,16.8
+200,27,3.8,16.8,17.5
+80,31,5.1,17.5,17.1
+40,35,6.3,17.1,16.4
+110,33,5.5,16.4,16.9
+170,28,4.0,16.9,17.8
